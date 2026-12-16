@@ -1,0 +1,5 @@
+[
+ {"id":"L01","nome":"OpticaMedica — Plateau","ilha":"Santiago","cidade":"Praia","endereco":"Av. Amilcar Cabral, Plateau, Praia, Santiago, Cabo Verde","telefone":"+238 988 85 00","latitude":14.918,"longitude":-23.509,"horario":"Segunda a sábado · 09:00–18:00"},
+ {"id":"L02","nome":"OpticaMedica — Palmarejo","ilha":"Santiago","cidade":"Praia","endereco":"Praça Center, Palmarejo, Praia, Santiago, Cabo Verde","telefone":"+238 972 75 75","latitude":14.92,"longitude":-23.53,"horario":"Segunda a sábado · 09:00–18:00"},
+ {"id":"L03","nome":"OpticaMedica — Pont d'Água","ilha":"Santiago","cidade":"Pont d'Água","endereco":"Pont d'Água, Mindelo, São vicente, Cabo Verde","telefone":"+238 987 50 60","latitude":15.10,"longitude":-23.68,"horario":"Segunda a sexta · 09:00–17:00"}
+]

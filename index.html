@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra óculos e encontre a loja OpticaMedica mais próxima.">
+  <title>OpticaMedica — Encontre o seu estilo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="assets/logo.webp" type="image/x-icon">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+  <header class="header"><a class="brand" href="#inicio"><img src="assets/logo.webp"
+        alt="OpticaMedica"><span>Optica<span class="brand-blue">Medica</span></span></a>
+    <nav><a href="#catalogo">Catálogo</a><a href="#como-funciona">Como funciona</a><a href="#lojas">Lojas</a></nav>
+    <button class="wallet-link" id="open-wallet" type="button">▣ Minha carteira</button><a class="header-cta"
+      href="#catalogo">Explorar óculos <span>↗</span></a><button class="menu-btn" aria-label="Abrir menu">☰</button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy"><span class="eyebrow"><i></i> O SEU PRÓXIMO OLHAR COMEÇA AQUI</span>
+        <h1>Encontre os óculos<br>que <em>combinam consigo.</em></h1>
+        <p>Descubra modelos, compare opções e encontre a loja onde o seu próximo par está à sua espera.</p>
+        <div class="hero-actions"><a class="btn-primary" href="#catalogo">Explorar catálogo <span>→</span></a><a
+            class="text-link" href="#como-funciona">Como funciona <span>↗</span></a></div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>O</span><span>M</span><span>+</span></div>
+          <div><strong>Estilo. Escolha. Proximidade.</strong><small>Encontre o modelo certo, perto de si.</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div><img class="hero-glasses"
+          src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1100&q=90"
+          alt="Óculos modernos">
+        <div class="floating-note note-top"><span class="note-icon">✦</span>
+          <div><b>O seu estilo</b><small>Começa na escolha</small></div>
+        </div>
+        <div class="floating-note note-bottom"><span class="pin">⌖</span>
+          <div><b>Encontre perto de si</b><small>Lojas e localização</small></div>
+        </div>
+        <div class="hero-stamp">SEE<br>THE<br>WORLD</div>
+      </div>
+    </section>
+    <section class="trust-strip">
+      <div><b>01</b><span>Descubra modelos</span></div>
+      <div><b>02</b><span>Encontre uma loja</span></div>
+      <div><b>03</b><span>Reserve em poucos passos</span></div>
+    </section>
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div><span class="eyebrow">A NOSSA SELEÇÃO</span>
+          <h2>O catálogo <em>OpticaMedica</em></h2>
+          <p>Modelos para diferentes estilos, ocasiões e personalidades.</p>
+        </div><a class="text-link desktop-link" href="#produtos">Ver coleção <span>↗</span></a>
+      </div>
+      <div class="category-row"><button class="filter-chip active" data-category="Todos">Todos os
+          modelos</button><button class="filter-chip" data-category="Graduados">Graduados</button><button
+          class="filter-chip" data-category="Sol">Óculos de sol</button><span class="filter-spacer"></span><label
+          class="search-box"><span>⌕</span><input id="search" type="search"
+            placeholder="Pesquisar modelo ou marca..."></label></div>
+      <div class="product-grid" id="produtos">
+        <div class="loading">A preparar a coleção...</div>
+      </div>
+    </section>
+    <section class="inspiration section">
+      <div class="section-heading">
+        <div><span class="eyebrow">INSPIRAÇÃO OPTICAMEDICA</span>
+          <h2>Óculos para <em>cada expressão.</em></h2>
+          <p>Explore diferentes estilos e imagine o seu próximo visual.</p>
+        </div>
+        <div class="carousel-controls"><button id="carousel-prev" aria-label="Anterior">←</button><button
+            id="carousel-next" aria-label="Seguinte">→</button></div>
+      </div>
+      <div class="inspiration-track" id="inspiration-track">
+        <article><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0U7CPrmjps5l4ZutcbDvYTuZxEjvEejUlFau7n4UhLuO9WID5rMDjD1s&s=10"
+            alt="Mulher usando óculos"><span>ESTILO E PERSONALIDADE</span></article>
+        <article><img
+            src="https://www.verhalovision.com/cdn/shop/files/BlackandSilverBrowlineFull-RimPureTitaniumSquareGlasses_5_large.webp?v=1784700885"
+            alt="Homem usando óculos"><span>CLÁSSICO CONTEMPORÂNEO</span></article>
+        <article><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4d_hzMaKhc21Xr9BGJELMOK-dODRYzK1F254562FwS3-AiniuAYidB8w&s=10"
+            alt="Pessoa com óculos"><span>LEVEZA NO DIA A DIA</span></article>
+        <article><img src="https://www.pontodevisao.com.br/wp-content/uploads/2022/09/iStock-1413476735-1.jpg"
+            alt="Look com óculos"><span>O SEU PRÓPRIO OLHAR</span></article>
+      </div>
+    </section>
+    <section class="editorial">
+      <div class="editorial-image"><img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0U7CPrmjps5l4ZutcbDvYTuZxEjvEejUlFau7n4UhLuO9WID5rMDjD1s&s=10"
+          alt="Pessoa com óculos"></div>
+      <div class="editorial-copy"><span class="eyebrow">MAIS DO QUE VER BEM</span>
+        <h2>O seu olhar.<br><em>A sua identidade.</em></h2>
+        <p>Um bom par de óculos acompanha a sua expressão, o seu ritmo e a forma como vê o mundo. Descubra o modelo que
+          fala por si.</p><a href="#catalogo" class="btn-primary">Encontrar o meu estilo <span>→</span></a>
+      </div>
+      <div class="editorial-side">OPTICAMEDICA · ESTILO COM VISÃO</div>
+    </section>
+    <section class="section how-section" id="como-funciona">
+      <div class="section-heading centered">
+        <div><span class="eyebrow">SIMPLES E PRÁTICO</span>
+          <h2>Do catálogo até <em>à loja.</em></h2>
+          <p>Escolher o seu próximo óculos nunca foi tão simples.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <article><span class="step-number">01</span>
+          <div class="step-icon">⌕</div>
+          <h3>Descubra</h3>
+          <p>Explore modelos, veja fotografias e conheça os detalhes de cada óculos.</p>
+        </article>
+        <article><span class="step-number">02</span>
+          <div class="step-icon">⌖</div>
+          <h3>Encontre</h3>
+          <p>Consulte as lojas onde o modelo está disponível e veja a localização.</p>
+        </article>
+        <article><span class="step-number">03</span>
+          <div class="step-icon">▦</div>
+          <h3>Reserve</h3>
+          <p>Faça a sua reserva e receba um QR Code para apresentar na loja.</p>
+        </article>
+      </div>
+    </section>
+    <section class="store-banner" id="lojas">
+      <div><span class="eyebrow">PERTO DE SI</span>
+        <h2>O seu próximo par<br>pode estar <em>mesmo perto.</em></h2>
+        <p>Consulte a localização das lojas e escolha onde pretende levantar o seu modelo.</p>
+      </div><a class="btn-light" href="#catalogo">Encontrar óculos <span>→</span></a>
+      <div class="banner-decoration">⌖</div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-main"><a class="brand footer-brand" href="#inicio"><img src="assets/logo.webp"
+          alt=""><span>Optica<span class="brand-blue">Medica</span></span></a>
+      <p>Veja o mundo ao seu estilo.</p><a href="#catalogo">Explorar catálogo ↗</a>
+    </div>
+    <div class="footer-bottom"><span>© 2026 OpticaMedica. Todos os direitos reservados.</span><span>Desenvolvido por
+        <b>Laço Digital</b></span></div>
+  </footer>
+  <div class="modal-backdrop" id="product-modal" aria-hidden="true">
+    <div class="modal product-modal"><button class="modal-close" data-close aria-label="Fechar">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="reserve-modal" aria-hidden="true">
+    <div class="modal reserve-modal"><button class="modal-close" data-close aria-label="Fechar">×</button>
+      <div id="reserve-content"></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="wallet-modal" aria-hidden="true">
+    <div class="modal wallet-modal"><button class="modal-close" data-close aria-label="Fechar">×</button>
+      <div id="wallet-content"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+</body>
+
+</html>
